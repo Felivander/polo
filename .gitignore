@@ -1,0 +1,15 @@
+# .venv & packages
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Local data (SQLite, ChromaDB)
+data/
+*.db
+!data/.gitkeep
+
+# Logs & temp
+*.log
+tmp/
+.temp/

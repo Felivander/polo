@@ -1,0 +1,20 @@
+# ─── Core UI & capture ────────────────────────────────────────────────────────
+customtkinter==5.2.2
+mss==9.0.2
+Pillow>=10.0
+psutil==5.9.8
+pynput==1.7.7
+
+# ─── Windows active-app detection ────────────────────────────────────────────
+# Provides win32gui / win32process — required for precise foreground-window detection
+pywin32>=306
+
+# ─── Ollama Python client (Phase 2+) ─────────────────────────────────────────
+ollama>=0.2.1
+
+# ─── Vector memory (Phase 5) ─────────────────────────────────────────────────
+chromadb>=0.5.0
+sentence-transformers>=3.0.0
+
+# ─── System notifications (Phase 6) ──────────────────────────────────────────
+plyer==2.1.0
